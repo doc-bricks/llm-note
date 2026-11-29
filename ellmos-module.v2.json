@@ -24,6 +24,11 @@
     "cli",
     "ui"
   ],
+  "ui": {
+    "surfaces": [
+      "/notizen"
+    ]
+  },
   "state": {
     "ownership": "module",
     "location": "user-home"
